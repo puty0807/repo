@@ -4,6 +4,12 @@
 
   var storageKey = 'phs-repo-language';
   var translations = {
+    "クラッシュログから関与した可能性のあるTweakと、その根拠を確認できる独立アプリ。": "Inspect crash reports and the evidence for potentially involved tweaks in a standalone app.",
+    "ホーム画面のFAULT TRACEを開き、診断一覧を確認。ログが読めない場合は「ログ選択」から.ipsを選ぶ。": "Open FAULT TRACE on the Home Screen. If the report list is inaccessible, use the log picker to select an .ips file.",
+    "iOS 15・Dopamine Rootless向けの試用版。arm64ビルドとパッケージ検査済み。実機での起動・ログ読取・診断精度は未確認。": "Preview for iOS 15 and Dopamine Rootless. The arm64 build and package checks passed. Launch, log access and accuracy on a physical iPhone await testing.",
+    "同時に読み込まれたTweakは競合の候補。原因を判断するには再現条件との照合が必要。": "Tweaks loaded together are possible conflict candidates. Compare with the reproduction conditions before attributing a cause.",
+    "クラッシュ ログ IPS 診断 競合 読み取り専用": "crash log IPS diagnosis conflict read-only",
+
     "録画をホームで一度試してから「録画の診断を確認」を押す。開始/停止・状態・経路・エラーdomain/codeを表示し、このボタンで録画は実行しない。止まらない場合は標準操作で停止する。「応答あり」は写真保存の成功を示さない。": "Try recording once on Home, then tap Check Recording Diagnostics. It shows start/stop, status, route and error domain/code; the button does not record. If recording will not stop, use the standard controls. Acknowledgment does not prove a saved movie.",
     "診断の「撮影経路」で要求先・型の不一致・API未検出・例外を確認できる。「要求済み」は写真の保存成功を示す表示ではない。": "Screenshot Route in diagnostics reports the requested route, ABI mismatch, missing API or exception. A dispatched request does not prove that a photo was saved.",
     "座標・入力内容・画像・イベント履歴は保存しない。件数と最後のウィンドウ種別はメモリで保持し、診断を要求したときだけ端末内へ保存する。": "No coordinates, input text, images or event history are stored. Counts and the last window type stay in memory and are saved locally only when diagnostics are requested.",

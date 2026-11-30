@@ -29,12 +29,13 @@ WEB_SLUGS = {
     "jp.puteihirose.pin": "pin",
     "jp.puteihirose.locknote": "notes",
     "jp.puteihirose.gesture": "gesture",
+    "com.puteihirose.faulttrace": "fault-trace",
 }
 
 
 # New previews may have no genuine device images yet. Require an explicit
 # matching notice instead of inventing screenshots or relaxing other packages.
-SCREENSHOTS_PENDING = {"jp.puteihirose.gesture": "実機スクリーンショットは準備中。掲載画像はありません。"}
+SCREENSHOTS_PENDING = {"com.puteihirose.faulttrace": "実機スクリーンショットは準備中。掲載画像はありません。", "jp.puteihirose.gesture": "実機スクリーンショットは準備中。掲載画像はありません。"}
 
 def require(condition, message):
     if not condition:

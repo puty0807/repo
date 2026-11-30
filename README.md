@@ -14,6 +14,10 @@
 - [LockNoteのスクリーンショット](https://puty0807.github.io/repo/#notes)
 - [Ｐ.Ｈ.Ｓ 公式サイト](https://puteihirose.com/)
 
+## P.H.S FAULT TRACE 0.1.0（試用版）
+
+クラッシュログから関与した可能性のあるTweakと、その根拠を確認できる独立アプリ。ホーム画面のFAULT TRACEを開き、診断一覧を確認。ログが読めない場合は「ログ選択」から.ipsを選ぶ。iOS 15・Dopamine Rootless向けの試用版。arm64ビルドとパッケージ検査済み。実機での起動・ログ読取・診断精度は未確認。 [詳細](https://puty0807.github.io/repo/#fault-trace)
+
 ## LockNote 0.1.3（Beta / 位置固定・文字サイズ・編集操作）
 
 ロック画面から編集できる付箋。黄色い見出しと薄い罫線の入った紙の背景。本文欄は約4行から始まり、改行や折り返しで縦に広がる。

@@ -9,6 +9,7 @@ slugs = {
     "jp.puteihirose.pin": "pin",
     "jp.puteihirose.locknote": "notes",
     "jp.puteihirose.gesture": "gesture",
+    "com.puteihirose.faulttrace": "fault-trace",
 }
 entries = []
 for stanza in index.read_text(encoding="utf-8").strip().split("\n\n"):

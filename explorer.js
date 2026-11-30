@@ -62,6 +62,12 @@ document.addEventListener('keydown', (event) => {
 
 const featured = [
   {
+    slug: 'fault-trace', id: 'com.puteihirose.faulttrace', name: 'P.H.S FAULT TRACE',
+    version: '0.1.0', icon: './icons/fault-trace.png', category: 'Utilities',
+    summary: 'クラッシュログから関与した可能性のあるTweakと、その根拠を確認できる独立アプリ。',
+    keywords: 'クラッシュ ログ IPS 診断 競合 読み取り専用'
+  },
+  {
     slug: 'keyboard', id: 'jp.puteihirose.keyboard', name: 'P.H.S KEYBOARD',
     version: '0.0.19', icon: './icons/keyboard.png',
     summary: 'CLIPを対応アプリ間で共有。コピーしたパスワードにも対応。KEYバーの配置・移動も改善。',

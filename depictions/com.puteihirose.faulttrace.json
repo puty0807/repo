@@ -1,0 +1,41 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "詳細",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "P.H.S FAULT TRACE"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "バージョン",
+          "text": "0.1.0 Preview"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "クラッシュログから関与した可能性のあるTweakと、その根拠を確認できる独立アプリ。"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "ホーム画面のFAULT TRACEを開き、診断一覧を確認。ログが読めない場合は「ログ選択」から.ipsを選ぶ。"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "同時に読み込まれたTweakは競合の候補。原因を判断するには再現条件との照合が必要。"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "iOS 15・Dopamine Rootless向けの試用版。arm64ビルドとパッケージ検査済み。実機での起動・ログ読取・診断精度は未確認。"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "実機スクリーンショットは準備中。掲載画像はありません。"
+        }
+      ]
+    }
+  ]
+}
