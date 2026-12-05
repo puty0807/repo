@@ -13,11 +13,15 @@
         {
           "class": "DepictionTableTextView",
           "title": "バージョン",
-          "text": "0.1.0 Preview"
+          "text": "0.1.0-1 Preview"
         },
         {
           "class": "DepictionMarkdownView",
           "markdown": "クラッシュログから関与した可能性のあるTweakと、その根拠を確認できる独立アプリ。"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "手動の原因・解決記録は根拠と照合した状態を区別します。自動で原因確定・修復はしません。"
         },
         {
           "class": "DepictionMarkdownView",

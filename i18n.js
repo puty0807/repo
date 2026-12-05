@@ -4,6 +4,7 @@
 
   var storageKey = 'phs-repo-language';
   var translations = {
+    "手動の原因・解決記録は根拠と照合した状態を区別します。自動で原因確定・修復する機能ではありません。": "Manual cause and resolution records distinguish evidence-backed status. The app does not confirm causes or repair your device automatically.",
     "クラッシュログから関与した可能性のあるTweakと、その根拠を確認できる独立アプリ。": "Inspect crash reports and the evidence for potentially involved tweaks in a standalone app.",
     "ホーム画面のFAULT TRACEを開き、診断一覧を確認。ログが読めない場合は「ログ選択」から.ipsを選ぶ。": "Open FAULT TRACE on the Home Screen. If the report list is inaccessible, use the log picker to select an .ips file.",
     "iOS 15・Dopamine Rootless向けの試用版。arm64ビルドとパッケージ検査済み。実機での起動・ログ読取・診断精度は未確認。": "Preview for iOS 15 and Dopamine Rootless. The arm64 build and package checks passed. Launch, log access and accuracy on a physical iPhone await testing.",

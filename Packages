@@ -17,6 +17,25 @@ SileoDepiction: https://puty0807.github.io/repo/depictions/com.puteihirose.fault
 Icon: https://puty0807.github.io/repo/icons/fault-trace.png
 Depiction: https://puty0807.github.io/repo/#fault-trace
 
+Package: com.puteihirose.faulttrace
+Version: 0.1.0-1
+Architecture: iphoneos-arm64
+Maintainer: P.H.S
+Installed-Size: 208
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.puteihirose.faulttrace_0.1.0-1_iphoneos-arm64.deb
+Size: 63552
+MD5sum: 6b6d368266d74bb3a91576f67cdf0a18
+SHA1: bf48d8dc42c58a190c09276a9066d26c4a5046f3
+SHA256: 2f73acc7b23624bab839b52ac4884beeea87e6be298023ac255eb565e9b4b6bb
+Section: Utilities
+Description: Read-only crash report triage and package correlation for rootless iOS 15+; no automatic repairs.
+Author: P.H.S
+Name: P.H.S FAULT TRACE
+SileoDepiction: https://puty0807.github.io/repo/depictions/com.puteihirose.faulttrace.json
+Icon: https://puty0807.github.io/repo/icons/fault-trace.png
+Depiction: https://puty0807.github.io/repo/#fault-trace
+
 Package: jp.puteihirose.gesture
 Version: 0.1.0
 Architecture: iphoneos-arm64

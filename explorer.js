@@ -63,7 +63,7 @@ document.addEventListener('keydown', (event) => {
 const featured = [
   {
     slug: 'fault-trace', id: 'com.puteihirose.faulttrace', name: 'P.H.S FAULT TRACE',
-    version: '0.1.0', icon: './icons/fault-trace.png', category: 'Utilities',
+    version: '0.1.0-1', icon: './icons/fault-trace.png', category: 'Utilities',
     summary: 'クラッシュログから関与した可能性のあるTweakと、その根拠を確認できる独立アプリ。',
     keywords: 'クラッシュ ログ IPS 診断 競合 読み取り専用'
   },
